@@ -14,8 +14,8 @@ I suggest using GitHub's "Watch" feature if you'd like to be notified when the s
 
 * **Schedules:** [`https://splatoon2.ink/data/schedules.json`](https://splatoon2.ink/data/schedules.json)
 <br>The main Regular, Ranked, and League Battle schedules.
-* **Salmon Run Calendar:** [`https://splatoon2.ink/data/salmonruncalendar.json`](https://splatoon2.ink/data/salmonruncalendar.json)
-<br>Upcoming Salmon Run schedules and map/weapon data (when available).
+* **Salmon Run Schedules:** [`https://splatoon2.ink/data/coop-schedules.json`](https://splatoon2.ink/data/coop-schedules.json)
+<br>Upcoming Salmon Run schedules and map/weapon data.
 * **SplatNet Gear:** [`https://splatoon2.ink/data/merchandises.json`](https://splatoon2.ink/data/merchandises.json)
 <br>Gear currently available via SplatNet.
 * **Splatfests:** [`https://splatoon2.ink/data/festivals.json`](https://splatoon2.ink/data/festivals.json)
