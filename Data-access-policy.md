@@ -19,7 +19,7 @@ I suggest using GitHub's "Watch" feature if you'd like to be notified when the s
 * **SplatNet Gear:** [`https://splatoon2.ink/data/merchandises.json`](https://splatoon2.ink/data/merchandises.json)
 <br>Gear currently available via SplatNet.
 * **Splatfests:** [`https://splatoon2.ink/data/festivals.json`](https://splatoon2.ink/data/festivals.json)
-<br>Festival data for each region. (Note: Data for the EU/JP regions is entered manually and may not be "complete" compared to NA data.)
+<br>Festival data and results for each region.
 
 If you have any trouble, you can contact me via [email](mailto:matt@isenhower.com) or [Twitter](https://twitter.com/mattisenhower).
 
