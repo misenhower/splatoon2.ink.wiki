@@ -1,12 +1,12 @@
-In general, I don't mind if people use data from Splatoon2.ink on their own sites/bots/apps/etc.
+Please feel free to use data from Splatoon2.ink in your own sites/bots/apps/etc!
 I don't do anything specifically to block people from accessing the data (although the site is run through CloudFlare which may apply its own filtering).
 
 If you would like to use the site's data on your own site, Discord/IRC bot, app, etc.:
 
-* **Credit** - If your site, bot, or app is public-facing (i.e., if people other than you can view it), please provide a link back to [Splatoon2.ink](https://splatoon2.ink) crediting it as your data source.
+* **Credit** - If your site, bot, or app is public-facing (i.e., if people other than you can view it), please consider providing a link back to [Splatoon2.ink](https://splatoon2.ink) crediting it as your data source.
 * **Access Frequency** - Data on the site is updated once per hour, and maps rotate once every other hour, so there isn't much reason to refresh data more frequently than that. Caching is encouraged.
 * **Hotlinking** - Avoid [hotlinking](https://en.wikipedia.org/wiki/Inline_linking) if possible.
-* **Free of Charge** - Your app or service must be provided free of charge (i.e., you may not use data from Splatoon2.ink in paid apps).
+* **Free of Charge** - Your app or service must be provided free of charge (i.e., please do not use data from Splatoon2.ink in paid apps).
 
 ## Data URLs
 **Note:** These URLs may change at any time.
