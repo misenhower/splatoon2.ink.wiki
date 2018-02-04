@@ -20,6 +20,19 @@ I suggest using GitHub's "Watch" feature if you'd like to be notified when the s
 <br>Gear currently available via SplatNet.
 * **Splatfests:** [`https://splatoon2.ink/data/festivals.json`](https://splatoon2.ink/data/festivals.json)
 <br>Festival data and results for each region.
+* **Timeline:** [`https://splatoon2.ink/data/timeline.json`](https://splatoon2.ink/data/timeline.json)
+<br>Contains new weapon availability info (for around 3 days after the weapon is released) and Salmon Run gear data.
+* **Locale Data:** Translations for map/weapon/gear names.
+  * [English](https://splatoon2.ink/data/locale/en.json)
+  * [Spanish](https://splatoon2.ink/data/locale/es.json)
+  * [Spanish (Mexico)](https://splatoon2.ink/data/locale/es-MX.json)
+  * [French](https://splatoon2.ink/data/locale/fr.json)
+  * [French (Canada)](https://splatoon2.ink/data/locale/fr-CA.json)
+  * [German](https://splatoon2.ink/data/locale/de.json)
+  * [Dutch](https://splatoon2.ink/data/locale/nl.json)
+  * [Italian](https://splatoon2.ink/data/locale/it.json)
+  * [Russian](https://splatoon2.ink/data/locale/ru.json)
+  * [Japanese](https://splatoon2.ink/data/locale/ja.json)
 
 If you have any trouble, you can contact me via [email](mailto:matt@isenhower.com) or [Twitter](https://twitter.com/mattisenhower).
 
