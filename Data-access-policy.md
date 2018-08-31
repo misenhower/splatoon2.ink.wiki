@@ -7,6 +7,11 @@ If you would like to use the site's data on your own site, Discord/IRC bot, app,
 * **Access Frequency** - Data on the site is updated once per hour, and maps rotate once every other hour, so there isn't much reason to refresh data more frequently than that. Caching is encouraged.
 * **Hotlinking** - Avoid [hotlinking](https://en.wikipedia.org/wiki/Inline_linking) if possible.
 * **Free of Charge** - Your app or service must be provided free of charge (i.e., please do not use data from Splatoon2.ink in paid apps).
+  * **Ads** - While the use of Splatoon2.ink data within apps/websites/bots/etc. that have ads is not explicitly banned at this time, I would strongly recommend against using ads to avoid unwanted negative attention from Nintendo. You're unlikely to make much money from ads for such a niche product anyway, so they're most likely not worth the detriment to your app's user experience.
+  * **Donations** - If you request donations from your users, they must be optional. All features of your app/website/bot/etc. that use data from Splatoon2.ink must be made available freely (i.e., you can't require users to donate to unlock functionality that is powered by Splatoon2.ink).
+
+These terms may change at any time.
+If you have any questions please feel free to contact me.
 
 ## Data URLs
 **Note:** These URLs may change at any time.
