@@ -25,6 +25,10 @@ I suggest using GitHub's "Watch" feature if you'd like to be notified when the s
 <br>Gear currently available via SplatNet.
 * **Splatfests:** [`https://splatoon2.ink/data/festivals.json`](https://splatoon2.ink/data/festivals.json)
 <br>Festival data and results for each region.
+* **Splatfest Rankings:** [`https://splatoon2.ink/data/festivals/<region>-<festival_id>-rankings.json`](https://splatoon2.ink/data/festivals/na-5060-rankings.json)
+<br>Ranking data for each Splatfest in each region.
+<br>Replace `<region>` with the desired region (`na`, `eu`, or `jp`), and replace `<festival_id>` with the ID number for the desired Splatfest.
+<br>Example: `https://splatoon2.ink/data/festivals/na-5060-rankings.json`
 * **Timeline:** [`https://splatoon2.ink/data/timeline.json`](https://splatoon2.ink/data/timeline.json)
 <br>Contains new weapon availability info (for around 3 days after the weapon is released) and Salmon Run gear data.
 * **Locale Data:** Translations for map/weapon/gear names.
