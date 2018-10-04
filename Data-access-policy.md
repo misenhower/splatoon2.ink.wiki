@@ -29,6 +29,7 @@ I suggest using GitHub's "Watch" feature if you'd like to be notified when the s
 <br>Ranking data for each Splatfest in each region.
 <br>Replace `<region>` with the desired region (`na`, `eu`, or `jp`), and replace `<festival_id>` with the ID number for the desired Splatfest.
 <br>Example: `https://splatoon2.ink/data/festivals/na-5060-rankings.json`
+<br>Ranking data will be available after each Splatfest ends, once the results are available.
 * **Timeline:** [`https://splatoon2.ink/data/timeline.json`](https://splatoon2.ink/data/timeline.json)
 <br>Contains new weapon availability info (for around 3 days after the weapon is released) and Salmon Run gear data.
 * **Locale Data:** Translations for map/weapon/gear names.
