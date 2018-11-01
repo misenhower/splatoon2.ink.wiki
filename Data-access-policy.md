@@ -1,10 +1,11 @@
 Please feel free to use data from Splatoon2.ink in your own sites/bots/apps/etc!
-I don't do anything specifically to block people from accessing the data (although the site is run through CloudFlare which may apply its own filtering).
+I don't block people from accessing the site's data except in cases of abuse, excessive requests, etc. (although the site is run through CloudFlare which may apply its own filtering).
 
 If you would like to use the site's data on your own site, Discord/IRC bot, app, etc.:
 
 * **Credit** - If your site, bot, or app is public-facing (i.e., if people other than you can view it), please consider providing a link back to [Splatoon2.ink](https://splatoon2.ink) crediting it as your data source.
 * **Access Frequency** - Data on the site is updated once per hour, and maps rotate once every other hour, so there isn't much reason to refresh data more frequently than that. Caching is encouraged.
+* **User Agent** - Please consider setting a `User-Agent` header for your requests that contains the name of your bot and where I can reach you. This helps in case your bot starts doing something bad like making too many requests since I can contact you before blocking its IP. Set the header to something like `yourbotname/1.0 (+http://example.com)` or include Discord contact info, etc.
 * **Hotlinking** - Avoid [hotlinking](https://en.wikipedia.org/wiki/Inline_linking) if possible.
 * **Free of Charge** - Your app or service must be provided free of charge (i.e., please do not use data from Splatoon2.ink in paid apps).
   * **Ads** - While the use of Splatoon2.ink data within apps/websites/bots/etc. that have ads is not explicitly banned at this time, I would strongly recommend against using ads to avoid unwanted negative attention from Nintendo. You're unlikely to make much money from ads for such a niche product anyway, so they're most likely not worth the detriment to your app's user experience.
